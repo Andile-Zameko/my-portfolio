@@ -15,6 +15,7 @@ function Projects() {
       status: "In Progress",
       image: "/profile.png",
       imageFit: "cover",
+      url: "https://github.com/Andile-Zameko/my-portfolio",
     },
     {
       title: "Fridge Management System",
