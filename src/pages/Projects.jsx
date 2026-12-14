@@ -22,7 +22,7 @@ function Projects() {
       description: "A fridge management project hosted on GitHub.",
       status: "GitHub Repository",
       image: "/ehealth-management.jpg",
-      url: "https://github.com/s225065541/FridgeManagementSystem_2.git",
+      url: "https://github.com/Andile-Zameko/Fridge-Management-SystemM",
     },
     {
       title: "Employee Management System",
